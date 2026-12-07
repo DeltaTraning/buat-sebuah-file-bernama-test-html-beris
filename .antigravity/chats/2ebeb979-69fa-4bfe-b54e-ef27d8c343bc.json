@@ -3,7 +3,7 @@
   "name": "Buat sebuah file bernama test.html berisi",
   "createdAt": "2026-12-07T03:52:13.471Z",
   "filename": "2ebeb979-69fa-4bfe-b54e-ef27d8c343bc.json",
-  "geminiStarted": false,
+  "geminiStarted": true,
   "messages": [
     {
       "id": "46a0c47b-626b-4c88-85a9-58a2a3c09d58",
@@ -14,6 +14,30 @@
       "client_type": "gemini-bridge",
       "parent_message_id": null,
       "created_at": "2026-12-07T04:06:30.851Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "5fa1abf8-2b29-43d7-b7e5-aa5a3af00c0e",
+      "role": "agent",
+      "content": "Halo! Ada yang bisa saya bantu dengan proyek Anda hari ini?",
+      "status": "completed",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "46a0c47b-626b-4c88-85a9-58a2a3c09d58",
+      "created_at": "2026-12-07T04:06:39.107Z",
+      "sender": "macOS",
+      "is_cancelled": false
+    },
+    {
+      "id": "96fafb1c-25b0-4be3-bbd1-707919dff790",
+      "role": "user",
+      "content": "Buat sebuah file bernama test.html berisi halaman HTML sederhana dengan judul \"My First AI Project\" dan teks \"Hello World\". Simpan hasilnya ke proyek GitHub yang sudah terhubung.",
+      "status": "pending",
+      "model": "gemini-4-hydrogen-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-07T04:07:14.895Z",
       "sender": "ios",
       "is_cancelled": false
     }
